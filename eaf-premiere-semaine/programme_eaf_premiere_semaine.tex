@@ -1,0 +1,254 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{french}
+\usepackage[margin=17mm,top=20mm,bottom=20mm,headheight=14pt]{geometry}
+\setlength{\headheight}{14pt}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{hyperref}
+\usepackage{needspace}
+\usepackage[most]{tcolorbox}
+
+\definecolor{accent}{HTML}{17365D}
+\definecolor{accent2}{HTML}{B08A2E}
+\definecolor{bleuclair}{HTML}{EEF3F8}
+\definecolor{gris}{HTML}{5B6570}
+\definecolor{ligne}{HTML}{C9D4E0}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  urlcolor=accent,
+  pdftitle={Programme de progression EAF — Première},
+  pdfauthor={Document pédagogique},
+  pdfsubject={Semaine de révision — Épreuve anticipée de français}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gris}Français · Première · EAF}
+\fancyhead[R]{\small\color{gris}Semaine de révision}
+\fancyfoot[C]{\small\color{gris}Page \thepage\ / \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\color{ligne}\hrule width\headwidth height 0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\setlist[itemize]{leftmargin=5mm,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=6mm,itemsep=2pt,topsep=3pt}
+
+\titleformat{\section}{\Large\bfseries\color{accent}}{\thesection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.4ex plus .4ex}{0.8ex}
+\titleformat{\subsection}{\large\bfseries\color{accent}}{\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{1.2ex plus .3ex}{0.6ex}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{T}{>{\raggedright\arraybackslash}p{18mm}}
+
+\newtcolorbox{encadre}{
+  enhanced,
+  colback=bleuclair,
+  colframe=accent,
+  boxrule=0.6pt,
+  arc=1.5mm,
+  left=2.5mm,
+  right=2.5mm,
+  top=2mm,
+  bottom=2mm
+}
+
+\newtcolorbox{titre}{
+  enhanced,
+  colback=accent,
+  colframe=accent,
+  arc=2mm,
+  left=4mm,
+  right=4mm,
+  top=4mm,
+  bottom=4mm
+}
+
+\newcommand{\jour}[2]{\Needspace{7\baselineskip}\subsection*{#1\quad\color{gris}#2}}
+
+\begin{document}
+
+\begin{titre}
+  {\color{white}\sffamily\bfseries\Large FRANÇAIS · PREMIÈRE\par}
+  \vspace{2mm}
+  {\color{white}\sffamily\bfseries\huge Programme de progression d’une semaine\par}
+  \vspace{2mm}
+  {\color{white}\sffamily\large Épreuve anticipée de français · EAF\par}
+  \vspace{3mm}
+  {\color{white}\sffamily\small Session 2027 · Voie générale · 5 jours · 12 heures}
+\end{titre}
+
+\vspace{4mm}
+
+\begin{encadre}
+  \textbf{Objet du document.} Une semaine de consolidation et d’entraînement avant l’EAF, construite à partir des œuvres, des textes et des parcours étudiés en classe. Les séances sont adaptables à la voie technologique et au rythme de la classe. Les textes à analyser sont choisis par le professeur dans le récapitulatif officiel ou, pour le commentaire écrit, dans un texte littéraire étranger aux œuvres au programme.
+\end{encadre}
+
+\section{Repères pour l’épreuve}
+
+\begin{tabularx}{\textwidth}{L{34mm}Y}
+  \toprule
+  \rowcolor{bleuclair}
+  \textbf{Écrit} & 4 heures, coefficient 5. En voie générale : choix entre un commentaire et une dissertation, chacun noté sur 20. \\
+  \textbf{Oral} & 30 minutes de préparation puis 20 minutes, coefficient 5. \\
+  \midrule
+  \textbf{Oral — 1re partie} & Lecture du texte (2 points), explication linéaire (8 points), question de grammaire (2 points). \\
+  \textbf{Oral — 2e partie} & Présentation de l’œuvre choisie et entretien avec l’examinateur (8 points). \\
+  \bottomrule
+\end{tabularx}
+
+\vspace{2mm}
+\small\color{gris}Références : note de service du 17 septembre 2026 relative aux épreuves terminales anticipées de français, applicable à compter de la session 2027 ; programme de français de la classe de première.
+
+\section{Plan de la semaine}
+
+\begin{tabularx}{\textwidth}{>{\bfseries}p{12mm}L{42mm}>{\centering\arraybackslash}p{14mm}Y}
+  \toprule
+  \rowcolor{accent}
+  \color{white}Jour & \color{white}Finalité & \color{white}Durée & \color{white}Contenu principal \\
+  Jour 1 & Diagnostic et méthodes & 2 h & Bilan des acquis ; commentaire, dissertation, oral. \\
+  Jour 2 & Poésie et roman/récit & 2 h & Analyse de textes ; références ; premier plan écrit. \\
+  Jour 3 & Théâtre et littérature d’idées & 2 h & Analyse ; argumentation ; atelier oral. \\
+  Jour 4 & Évaluation écrite & 4 h & Sujet blanc en conditions d’examen. \\
+  Jour 5 & Correction et oral & 2 h & Analyse de copie ; simulations ; bilan individuel. \\
+  \bottomrule
+\end{tabularx}
+
+\clearpage
+\section{Déroulé détaillé}
+
+\jour{Jour 1 — Diagnostic et méthodes}{2 h}
+
+\textbf{Objectifs :} situer les acquis, identifier les priorités et restituer les attendus de l’écrit et de l’oral.
+
+\begin{tabularx}{\textwidth}{TL{42mm}Y}
+  \toprule
+  \rowcolor{bleuclair}
+  \textbf{Temps} & \textbf{Étape} & \textbf{Activités et production attendue} \\
+  0–20 min & Diagnostic & Lecture d’un court texte ; compréhension littérale, deux observations d’analyse, une question de syntaxe. \\
+  20–50 min & Commentaire & Dégager un problème, construire un plan en deux ou trois parties, rédiger un paragraphe analysant un effet de style. \\
+  50–80 min & Dissertation & Reformuler la question, annoncer une thèse, mobiliser une œuvre et un texte du parcours. \\
+  80–120 min & Oral & Présentation de deux minutes de l’œuvre choisie ; retour entre pairs sur le choix, les références et la clarté. \\
+  \bottomrule
+\end{tabularx}
+
+\textbf{Trace et évaluation :} copie diagnostique et grille orale commune. Le professeur relève trois priorités par élève.
+
+\jour{Jour 2 — Poésie et roman/récit}{2 h}
+
+\textbf{Objectifs :} analyser la forme et la voix poétiques ; mobiliser la narration et le personnage ; construire un plan avec des références précises.
+
+\begin{tabularx}{\textwidth}{TL{42mm}Y}
+  \toprule
+  \rowcolor{bleuclair}
+  \textbf{Temps} & \textbf{Étape} & \textbf{Activités et production attendue} \\
+  0–30 min & Poésie & Situer un poème ; observer la forme, le rythme, les images et la voix du locuteur. \\
+  30–60 min & Explication & Rédiger un paragraphe d’explication linéaire avec une citation brève et une question de grammaire. \\
+  60–90 min & Roman/récit & Comparer deux extraits : narration, point de vue, focalisation, personnage et vision du monde. \\
+  90–120 min & Écriture & Élaborer le plan d’un commentaire ou d’une dissertation en utilisant au moins une référence par objet d’étude. \\
+  \bottomrule
+\end{tabularx}
+
+\textbf{Trace et évaluation :} un paragraphe d’analyse et un plan notés avec la grille commune.
+
+\jour{Jour 3 — Théâtre et littérature d’idées}{2 h}
+
+\textbf{Objectifs :} analyser le dialogue et la dispute dramatique ; identifier thèse, argumentation et énonciation ; s’entraîner à l’oral.
+
+\begin{tabularx}{\textwidth}{TL{42mm}Y}
+  \toprule
+  \rowcolor{bleuclair}
+  \textbf{Temps} & \textbf{Étape} & \textbf{Activités et production attendue} \\
+  0–45 min & Théâtre & Analyser une dispute : didascalies, répliques, rapport de force, évolution des personnages et enjeu dramatique. \\
+  45–75 min & Littérature d’idées & Dégager la thèse d’un texte, ses arguments, son mouvement et sa visée ; relier à l’œuvre étudiée. \\
+  75–120 min & Atelier oral & En groupes de quatre : préparation courte, lecture expressive, explication d’un passage et question de grammaire. \\
+  \bottomrule
+\end{tabularx}
+
+\textbf{Trace et évaluation :} fiche de préparation orale et grille de retour entre pairs.
+
+\clearpage
+\jour{Jour 4 — Évaluation écrite blanche}{4 h}
+
+\textbf{Objectifs :} travailler l’autonomie, la gestion du temps et la production d’une copie complète.
+
+\begin{itemize}
+  \item En voie générale : sujet au choix entre commentaire et dissertation, conforme à l’épreuve.
+  \item En voie technologique : choisir le commentaire ou la contraction de texte suivie d’un essai.
+  \item Conditions : documents conformes à la consigne, temps de lecture et de réflexion inclus dans les 4 heures.
+  \item Production attendue : une copie structurée, avec références précises et soin de la langue.
+\end{itemize}
+
+\textbf{Trace et évaluation :} copie notée sur 20 à l’aide d’une grille compatible avec les attendus de l’épreuve.
+
+\jour{Jour 5 — Correction, oral et bilan}{2 h}
+
+\begin{tabularx}{\textwidth}{TL{42mm}Y}
+  \toprule
+  \rowcolor{bleuclair}
+  \textbf{Temps} & \textbf{Étape} & \textbf{Activités et production attendue} \\
+  0–40 min & Correction & Analyse collective de copies ; correction ciblée de la langue ; réécriture d’un paragraphe. \\
+  40–100 min & Oral & Ateliers en groupes : préparation, restitution et retour entre pairs ; vérification des quatre temps de l’épreuve. \\
+  100–120 min & Bilan & Chaque élève formule deux réussites, deux priorités et un plan de révision personnel. \\
+  \bottomrule
+\end{tabularx}
+
+\small
+\section{Grille commune d’évaluation}
+
+\begin{tabularx}{\textwidth}{L{48mm}Y L{22mm}}
+  \toprule
+  \rowcolor{accent}
+  \color{white}Critère & \color{white}Indicateurs observables & \color{white}Note \\
+  Compréhension et analyse & Sens littéral, repérage des procédés, citations exactes. & / 5 \\
+  Interprétation et culture & Problématique, jugement personnel, références mobilisées avec pertinence. & / 5 \\
+  Organisation & Problème ou thèse, plan lisible, paragraphes reliés, conclusion. & / 5 \\
+  Maîtrise de la langue & Clarté, correction syntaxique et orthographique, vocabulaire précis. & / 5 \\
+  \bottomrule
+\end{tabularx}
+
+\vspace{2mm}
+\small Pour l’oral, utiliser en complément les points officiels : lecture /2, explication /8, grammaire /2, présentation et entretien /8.
+
+\section{Fiche individuelle de révision}
+
+\begin{tabularx}{\textwidth}{L{52mm}Y}
+  \toprule
+  \rowcolor{bleuclair}
+  \textbf{Œuvre choisie pour l’oral} & \\
+  \textbf{Deux références à mobiliser} & \\
+  \textbf{Objet d’étude à consolider} & \\
+  \textbf{Point de grammaire prioritaire} & \\
+  \textbf{Deux réussites} & \\
+  \textbf{Deux priorités} & \\
+  \bottomrule
+\end{tabularx}
+
+\section{Sources officielles}
+
+\begin{itemize}
+  \item \href{https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N}{Note de service du 17 septembre 2026 — Épreuves terminales anticipées de français, session 2027}.
+  \item \href{https://eduscol.education.fr/1712/programmes-et-ressources-en-francais-voie-gt}{Éduscol — Programmes et ressources en français, voie générale et technologique}.
+\end{itemize}
+
+\vspace{1mm}
+\par{\small\color{gris}Document pédagogique adaptable ; il ne remplace pas les textes officiels ni les choix de l’enseignant.}
+
+\end{document}
